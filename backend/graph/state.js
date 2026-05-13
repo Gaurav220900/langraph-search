@@ -6,4 +6,6 @@ export const GraphState = Annotation.Root({
   answers: Annotation(),
   finalAnswer: Annotation(),
   currentStep: Annotation(),
+  confidence: Annotation(), 
+  retries: Annotation(), 
 });
